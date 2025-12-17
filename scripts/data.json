@@ -1,0 +1,38 @@
+[
+  {
+    "image": "images/article-image-01.png",
+    "date": "JULY 12, 2022",
+    "title": "HTML Structure",
+    "description": "Today I explored semantic HTML and learned how tags improve accessibility and SEO."
+  },
+  {
+    "image": "images/article-image-02.png",
+    "date": "JULY 15, 2022",
+    "title": "CSS Layout Basics",
+    "description": "Practiced Flexbox and Grid to build responsive layouts and simplify design challenges."
+  },
+  {
+    "image": "images/article-image-03.png",
+    "date": "JULY 18, 2022",
+    "title": "JavaScript Foundations",
+    "description": "Reviewed variables, loops, and functions. Finally understanding how logic flows!"
+  },
+  {
+    "image": "images/article-image-04.png",
+    "date": "JULY 20, 2022",
+    "title": "DOM Manipulation",
+    "description": "Built my first interactive feature by dynamically updating HTML with JavaScript."
+  },
+  {
+    "image": "images/article-image-05.png",
+    "date": "JULY 23, 2022",
+    "title": "Handling Events",
+    "description": "Learned how click, input, and keyboard events trigger changes in the UI."
+  },
+  {
+    "image": "images/article-image-06.png",
+    "date": "JULY 26, 2022",
+    "title": "Working with APIs",
+    "description": "Fetched data from a public API and displayed it using async/await—so satisfying!"
+  }
+]
