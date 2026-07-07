@@ -5,12 +5,14 @@ const renderPosts = (selector, items) => {
     const container = document.querySelector(selector);
     if (!container) return;
     container.innerHTML = items.map(article => `
-        <article class="grid-item">
+        <button class="grid-item">
+            <a href="article.html?id=${article.id}" class="article-link">
             <img class="grid-img" src="${article.image}" alt="${article.title}">
             <p class="grid-date">${article.date}</p>
             <p class="grid-title">${article.title}</p>
             <p class="grid-description">${article.description}</p>
-        </article>
+            </a>
+        </button>
     `).join('')
 }
 

@@ -1,38 +1,58 @@
 [
   {
+    "id": 1,
     "image": "images/article-image-01.png",
     "date": "JULY 12, 2022",
     "title": "HTML Structure",
-    "description": "Today I explored semantic HTML and learned how tags improve accessibility and SEO."
+    "description": "Today I explored semantic HTML and learned how tags improve accessibility and SEO.",
+    "content": "I learned about semantic HTML tags and how they improve accessibility and SEO. I also learned about the importance of using proper heading levels and how to structure content for better readability."
   },
   {
+    "id": 2,
     "image": "images/article-image-02.png",
     "date": "JULY 15, 2022",
     "title": "CSS Layout Basics",
-    "description": "Practiced Flexbox and Grid to build responsive layouts and simplify design challenges."
+    "description": "Practiced Flexbox and Grid to build responsive layouts and simplify design challenges.",
+    "content": "I practiced using Flexbox and Grid to create responsive layouts. I learned how to align items, distribute space, and create complex layouts with minimal code."
   },
   {
+    "id": 3,
     "image": "images/article-image-03.png",
     "date": "JULY 18, 2022",
     "title": "JavaScript Foundations",
-    "description": "Reviewed variables, loops, and functions. Finally understanding how logic flows!"
+    "description": "Reviewed variables, loops, and functions. Finally understanding how logic flows!",
+    "content": "I reviewed JavaScript fundamentals, including variables, loops, and functions. I also learned about control flow and how to use conditional statements to make decisions in my code."
   },
   {
+    "id": 4,
     "image": "images/article-image-04.png",
     "date": "JULY 20, 2022",
     "title": "DOM Manipulation",
-    "description": "Built my first interactive feature by dynamically updating HTML with JavaScript."
+    "description": "Built my first interactive feature by dynamically updating HTML with JavaScript.",
+    "content": "I learned how to manipulate the DOM using JavaScript. I practiced selecting elements, updating their content, and responding to user interactions."
   },
   {
+    "id": 5,
     "image": "images/article-image-05.png",
     "date": "JULY 23, 2022",
     "title": "Handling Events",
-    "description": "Learned how click, input, and keyboard events trigger changes in the UI."
+    "description": "Learned how click, input, and keyboard events trigger changes in the UI.",
+    "content": "I explored different types of events in JavaScript, such as click, input, and keyboard events. I learned how to attach event listeners and handle user interactions effectively."
   },
   {
+    "id": 6,
     "image": "images/article-image-06.png",
     "date": "JULY 26, 2022",
     "title": "Working with APIs",
-    "description": "Fetched data from a public API and displayed it using async/await—so satisfying!"
+    "description": "Fetched data from a public API and displayed it using async/await—so satisfying!",
+    "content": "I learned how to fetch data from a public API using async/await. I practiced handling responses, parsing JSON, and updating the UI with the fetched data."
+  },
+  {
+    "id": 7,
+    "image": "images/article-image-hero.png",
+    "date": "JULY 23, 2022",
+    "title": "My new journey as a bootcamp student.",
+    "description": "After several months of learning in the Frontend Developer Career Path, I've made the big jump over to the Bootcamp to get expert code reviews of my Solo Projects and meet like-minded peers.",
+    "content": "I like to think of myself as a lifelong learner. I used to spend hours and hours learning, then try to create simple projects using what I learned or work new techniques into existing projects. While that was fun, I felt like it would be helpful to share what I was learning and most things about my journey with the world. I started simple and gradually grew my learning journal site. I would take notes about what I was learning. After each learning session, I'd use my notes to not only reflect on what I learned but also write short summaries of what I learned using my own words. That helped me grok what I was learning, and I realized that posting my learning summaries was also helping others learn and stay motivated."
   }
 ]
